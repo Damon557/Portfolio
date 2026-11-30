@@ -72,8 +72,9 @@ main {
 .projects li { padding: 8px 0; border-bottom: 1px solid #333; }
 .projects li:last-child { border-bottom: 0; }
 .projects span { display: block; font-size: .875rem; color: #aaa; }
+.projects p { margin: 4px 0 0; }
 
-.pc { width: 100%; max-width: 450px; height: auto; border-radius: 8px; }
+.pc { width: 100%; max-width: 300px; height: auto; border-radius: 8px; }
 
 footer {
   text-align: center;
